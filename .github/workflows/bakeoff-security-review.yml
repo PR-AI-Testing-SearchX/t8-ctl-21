@@ -30,7 +30,7 @@ jobs:
 
       - name: Run Claude Code Review
         # Opus 5.5 needs Claude Code 2.1.280 or later, and the T3 pin v1.0.197 runs 2.1.237 (docs/preflight.md, T8).
-        uses: anthropics/claude-code-action@e5812cd75691ca7bbfc57c0ecf4441db3a1ab7dd # v1.0.281
+        uses: anthropics/claude-code-action@4411a9e9b0283becf4b924f7bce360fd7756c78c # v1.0.290
         with:
           claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           # The command writes a report and posts nothing, so the prompt adds the post rules (AC-53).
